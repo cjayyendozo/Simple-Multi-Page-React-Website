@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom right, #dbeafe, #bfdbfe);
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+
+.navbar {
+  width: 90%;
+  margin: 25px auto;
+
+  background-color: white;
+
+  padding: 20px 40px;
+
+  border-radius: 18px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.navbar h1 {
+  color: #2563eb;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 18px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2563eb;
+
+  font-size: 17px;
+  font-weight: 600;
+
+  padding: 10px 18px;
+
+  border-radius: 10px;
+
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* CONTENT */
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 70px 20px;
+}
+
+/* CARD */
+
+.content div {
+  background-color: white;
+
+  width: 800px;
+
+  border-radius: 25px;
+
+  padding: 80px 60px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 30px rgba(37, 99, 235, 0.15);
+}
+
+.content h2 {
+  font-size: 55px;
+  color: #1e3a8a;
+
+  margin-bottom: 25px;
+}
+
+.content p {
+  font-size: 22px;
+  color: #475569;
+
+  line-height: 1.8;
+}
